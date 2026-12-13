@@ -36,7 +36,7 @@ Want to report a bug, suggest a new feature, or share any feedback? You can use 
 - This repository's **[GitHub Issues](https://github.com/finnxwz/tidytasks/issues)** tab
 - The **[Support & Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSemDE-xt2X0N9riv2crN1FZNBXYUUaJsSk5GsM4JEE-D1PcfA/viewform)** *(no GitHub account needed)*
 
-For bug reports, please include your Obsidian version, device/platform, a small example, and what you expected to happen. Please remove any private note content before sharing examples.
+For bug reports, please include your Obsidian version, device/platform and a small example of what you expected to happen. Please remove any private note content before sharing examples.
 
 Thanks for using my plugins and supporting my work! - Finn
 
